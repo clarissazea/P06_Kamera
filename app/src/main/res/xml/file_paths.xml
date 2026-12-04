@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Path untuk folder eksternal privat aplikasi -->
+    <external-files-path
+        name="hasil_foto_files"
+        path="." />
+    <!-- Path untuk folder HasilFoto -->
+    <external-files-path
+        name="hasil_foto_sub"
+        path="HasilFoto/" />
+</paths>

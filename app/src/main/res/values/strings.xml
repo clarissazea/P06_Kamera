@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Kamera Android</string>
+    <string name="title_kamera">Kamera Android</string>
+    <string name="subtitle_kamera">Tugas Pemrograman Perangkat Bergerak</string>
+    <string name="btn_ambil_foto">Ambil Foto</string>
+    <string name="info_path_default">Foto belum diambil</string>
+    <string name="placeholder_foto">Belum Ada Foto\nTekan tombol di bawah untuk mengambil foto</string>
+    <string name="desc_img_hasil">Hasil Foto Kamera</string>
+    <string name="title_riwayat">Riwayat Foto</string>
+    <string name="empty_riwayat">Kosong</string>
+</resources>
